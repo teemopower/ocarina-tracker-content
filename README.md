@@ -32,6 +32,7 @@ content/
   fairy-thoughts.json      — Fairy Thoughts (23)
   fountains.json           — Great Fairy Fountains (6)
   hall-of-fallen-foes.json — Hall of Fallen Foes (9 bosses, 41 enemies, 3 trials)
+  watchouts.json           — notes on the Watch-outs screen (app 1.2+)
 ```
 
 ## The data format
@@ -52,7 +53,9 @@ content/
 - `title` — the name shown in the app.
 - `subtitle` — one line under the title, e.g. `23 thoughts · new in the remake`.
 - `icon` — one of: `skull`, `heart`, `flask`, `smile`, `route`, `sparkles`,
-  `swords`, `flame`. (Only these — a new icon needs an app update first.)
+  `swords`, `flame`, and (from app 1.2) `star`, `map`, `key`, `gem`, `fish`,
+  `music`, `eye`, `shield`. Any other value is drawn as `sparkles` in 1.2+
+  (app 1.1 and older reject it, which keeps those phones on the old content).
 - `items` — the checklist entries, in the order they appear in the app.
 
 ### One checklist item
@@ -177,3 +180,23 @@ Or paste the file into any online JSON validator.
 - **Ids are forever.** Never reuse or rename a published id.
 - **Counts must match.** If a file has 24 items, its manifest `count` must
   say 24 and `totalItems` must include them.
+
+
+## Adding things as the remake gets mapped (no app update needed)
+
+- **New spot in an existing list:** add the item to the list file, bump that
+  list's `count` and `totalItems` in `manifest.json`, then bump `version`.
+- **A whole new list** (e.g. a newly found collectible type): add a new list
+  file, add it to `lists` in `manifest.json` with its `count`, add its count to
+  `totalItems`, bump `version`. The app shows it as a new collection, in
+  search, and in every area automatically.
+- **New area:** just use the new place name in an item's `region`; the Areas
+  tab picks it up.
+- **Fix a hint or name:** edit it and bump `version`. Checkmarks are kept
+  because they are saved by `id`.
+- **Watch-outs notes** (`watchouts.json`, listed in the manifest as
+  `"watchOuts": {"file": "content/watchouts.json"}`):
+  `{"notes": [{"id", "title", "body", "tone": "warn"|"calm", "icon": "alert"|"save"|"people"|"repeat"|"clock"|"info"}]}`.
+  Bump `version` after editing. A bad notes file never blocks a checklist update.
+
+Always bump `version` — phones only download when it goes up.

@@ -1,0 +1,39 @@
+{
+  "notes": [
+    {
+      "id": "courtyard",
+      "icon": "alert",
+      "tone": "warn",
+      "title": "See the castle courtyard before the third Spiritual Stone",
+      "body": "Once you hold all three stones, a guard shuts the little water channel into the castle grounds — and it stays shut even after you travel back. Nothing collectible is lost, but that scene is gone for this file."
+    },
+    {
+      "id": "autosaves",
+      "icon": "save",
+      "tone": "warn",
+      "title": "Autosaves roll over",
+      "body": "The game keeps only a handful of autosaves and replaces the oldest first. Make a manual save before a dungeon or a fight you might want to replay."
+    },
+    {
+      "id": "townsfolk",
+      "icon": "people",
+      "tone": "calm",
+      "title": "Chat with townsfolk early",
+      "body": "What people say changes as the story moves on. If you like the side dialogue, talk to everyone before each dungeon."
+    },
+    {
+      "id": "upgrades",
+      "icon": "repeat",
+      "tone": "calm",
+      "title": "Upgrades replace the originals",
+      "body": "The longer chain and the stronger gauntlets take the place of the first versions for good. They are strictly better, so this costs you nothing."
+    },
+    {
+      "id": "go-back",
+      "icon": "clock",
+      "tone": "calm",
+      "title": "Missed something as young Link? You can go back",
+      "body": "After the first temple of your adult years you can swap between ages freely at the Temple of Time. Young-only spots, bean planting and earlier dungeons all stay reachable."
+    }
+  ]
+}

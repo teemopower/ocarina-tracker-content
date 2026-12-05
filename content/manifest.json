@@ -54,5 +54,8 @@
     "enemies": 41,
     "trials": 3,
     "count": 53
+  },
+  "watchOuts": {
+    "file": "content/watchouts.json"
   }
 }
