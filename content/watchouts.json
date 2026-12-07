@@ -34,6 +34,13 @@
       "tone": "calm",
       "title": "Missed something as young Link? You can go back",
       "body": "After the first temple of your adult years you can swap between ages freely at the Temple of Time. Young-only spots, bean planting and earlier dungeons all stay reachable."
+    },
+    {
+      "id": "update-game",
+      "icon": "info",
+      "tone": "warn",
+      "title": "Update the game before Malon's Friend and Fallen Foes runs",
+      "body": "Early versions had two known snags: the Malon's Friend event could get stuck (fixed in 1.1.2), and Hall of Fallen Foes time-attack records might not save properly (fixed in 1.1.3). Install the latest update first — a stuck Malon's Friend save picks up again once you update."
     }
   ]
 }
