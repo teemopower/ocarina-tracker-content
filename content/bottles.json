@@ -39,9 +39,9 @@
       "title": "Poe Collector's reward",
       "region": "Hyrule Castle Town",
       "era": "adult",
-      "needs": "Epona, Fairy Bow",
+      "needs": "Epona, Fairy Bow, Forest Temple cleared",
       "hint": "As an adult with Epona and the Fairy Bow, ride Hyrule Field and leap over the glowing purple markers on horseback to wake the Big Poes. Two arrows each brings one down — bottle its soul and sell five to the Poe Collector in the Ghost Shop at the Castle Town gate for 500 points. He rewards you with the final bottle.",
-      "remakeNote": "The remake only asks for 5 Big Poes (500 points). The original wanted all 10."
+      "remakeNote": "The remake only asks for 5 Big Poes (500 points). The original wanted all 10. Bring him all ten and he adds a Gold Rupee as a bonus."
     }
   ]
 }

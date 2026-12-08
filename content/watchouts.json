@@ -41,6 +41,20 @@
       "tone": "warn",
       "title": "Update the game before Malon's Friend and Fallen Foes runs",
       "body": "Early versions had two known snags: the Malon's Friend event could get stuck (fixed in 1.1.2), and Hall of Fallen Foes time-attack records might not save properly (fixed in 1.1.3). Install the latest update first — a stuck Malon's Friend save picks up again once you update."
+    },
+    {
+      "id": "big-poes",
+      "icon": "alert",
+      "tone": "warn",
+      "title": "Don't drink a bottled Big Poe",
+      "body": "A Big Poe in a bottle can be drunk by mistake, and a caught Big Poe never comes back. You only need 5 for the Poe Collector's bottle (10 earns a bonus Gold Rupee), so one slip won't cost you the bottle, but it does cost you the bonus. Take each one straight to the collector."
+    },
+    {
+      "id": "proving-grounds",
+      "icon": "info",
+      "tone": "calm",
+      "title": "Gerudo Proving Grounds charges every visit",
+      "body": "Each trip in costs 30 Rupees. Your progress inside is kept, so leaving isn't a disaster, but carry spare Rupees and try to finish the Ice Arrow run in one go."
     }
   ]
 }
