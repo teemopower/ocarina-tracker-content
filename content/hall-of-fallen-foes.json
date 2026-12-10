@@ -64,7 +64,14 @@
       "name": "Ganondorf",
       "location": "Ganon's Castle",
       "era": "adult",
-      "hint": "The final duel. Return his energy balls, strike him down, then finish the beast form with the Master Sword and Light Arrows."
+      "hint": "The duel atop the castle. Return his energy balls with your sword, then strike him while he's stunned."
+    },
+    {
+      "id": "boss-ganon",
+      "name": "Ganon",
+      "location": "Ganon's Castle",
+      "era": "adult",
+      "hint": "The beast form after Ganondorf falls, fought as its own battle in the Hall (the last fight of the Trial of the Hero of Time, per early guides). Stun it with Light Arrows, then hit its tail."
     }
   ],
   "enemies": [
@@ -359,24 +366,24 @@
   "trials": [
     {
       "id": "trial-01",
-      "title": "Boss trial I",
+      "title": "Three Spiritual Stones",
       "region": "Hall of Fallen Foes",
       "era": "adult",
-      "hint": "Start a boss gauntlet from a Kaepora Gaebora statue in the center of the Hall. Clear the bosses back to back to earn a trophy for Link's bedroom."
+      "hint": "Opens once the Forest Temple is cleared. Beat the three child-era bosses back to back to get a stone owl statue for Link's house."
     },
     {
       "id": "trial-02",
-      "title": "Boss trial II",
+      "title": "Awakening the Five Sages",
       "region": "Hall of Fallen Foes",
       "era": "adult",
-      "hint": "A second boss gauntlet from the center statues. Chain the rematches without stopping to add another trophy."
+      "hint": "Opens once the Spirit Temple is cleared. Beat the five temple bosses in a row to get a silver owl statue for Link's house."
     },
     {
       "id": "trial-03",
-      "title": "Boss trial III",
+      "title": "Trial of the Hero of Time",
       "region": "Hall of Fallen Foes",
       "era": "adult",
-      "hint": "A third boss gauntlet from the center statues. The hardest run of the Hall — finish it for the final trophy."
+      "hint": "Opens after the story ends. Ten battles in a row, Ganondorf and the final boss included. Clearing it gets the gold owl statue for Link's house."
     }
   ]
 }
