@@ -31,7 +31,7 @@ content/
   trading-quest.json       — Trading Quest (11)
   fairy-thoughts.json      — Fairy Thoughts (23)
   fountains.json           — Great Fairy Fountains (6)
-  hall-of-fallen-foes.json — Hall of Fallen Foes (9 bosses, 41 enemies, 3 trials)
+  hall-of-fallen-foes.json — Hall of Fallen Foes (10 bosses, 75 enemies, 3 trials)
   watchouts.json           — notes on the Watch-outs screen (app 1.2+)
 ```
 

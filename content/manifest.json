@@ -1,7 +1,7 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-09",
-  "totalItems": 243,
+  "version": 6,
+  "updatedAt": "2026-12-10",
+  "totalItems": 277,
   "lists": [
     {
       "id": "skulltulas",
@@ -51,9 +51,9 @@
     "title": "Hall of Fallen Foes",
     "file": "content/hall-of-fallen-foes.json",
     "bosses": 10,
-    "enemies": 41,
+    "enemies": 75,
     "trials": 3,
-    "count": 54
+    "count": 88
   },
   "watchOuts": {
     "file": "content/watchouts.json"
