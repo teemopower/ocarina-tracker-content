@@ -55,6 +55,13 @@
       "tone": "calm",
       "title": "Gerudo Proving Grounds charges every visit",
       "body": "Each trip in costs 30 Rupees. Your progress inside is kept, so leaving isn't a disaster, but carry spare Rupees and try to finish the Ice Arrow run in one go."
+    },
+    {
+      "id": "echo-gem-night",
+      "title": "Echo Gem chimes but no spider? Come back at night",
+      "body": "The Echo Gem (reward for 20 Skulltula tokens) chimes near any Gold Skulltula you still need. If it rings and you can't find one, that spider only comes out after dark — note the spot and return at night.",
+      "tone": "calm",
+      "icon": "clock"
     }
   ]
 }
