@@ -109,7 +109,7 @@
       "region": "Dungeons",
       "hint": "Defeat a Big Skulltula anywhere in the game to add its statue to the Hall.",
       "era": "both",
-      "remakeNote": "Zelda Dungeon's remake statue list has no separate Big Skulltula statue; it may share the Skulltula statue."
+      "remakeNote": "Neither Zelda Dungeon's remake statue list nor GameWith's remake enemy list shows a separate Big Skulltula, so it most likely shares the Skulltula statue. Tick both when you beat one."
     },
     {
       "id": "enemy-06",
@@ -327,9 +327,9 @@
     },
     {
       "id": "enemy-36",
-      "title": "Club Moblin",
+      "title": "Club Moblin (Great Moblin)",
       "region": "Sacred Grove",
-      "hint": "Defeat a Club Moblin anywhere in the game to add its statue to the Hall.",
+      "hint": "Defeat the big club-swinging Moblin (some guides call it Great Moblin) to add its statue to the Hall.",
       "era": "both"
     },
     {
@@ -373,7 +373,7 @@
       "region": "Forest Temple",
       "hint": "Defeat the green Poe sister in the Forest Temple.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-43",
@@ -381,7 +381,7 @@
       "region": "Forest Temple",
       "hint": "Defeat the blue Poe sister in the Forest Temple.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-44",
@@ -389,7 +389,7 @@
       "region": "Forest Temple",
       "hint": "Defeat the red Poe sister in the Forest Temple.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-45",
@@ -397,7 +397,7 @@
       "region": "Forest Temple",
       "hint": "Defeat the purple Poe sister who guards the basement elevator room.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-46",
@@ -405,7 +405,7 @@
       "region": "Forest Temple",
       "hint": "Knock the blue flame off this flying skull with your shield, then strike it.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-47",
@@ -413,7 +413,7 @@
       "region": "Forest Temple / Spirit Temple",
       "hint": "Hit the small green flying skull between its flame bursts.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-48",
@@ -421,7 +421,7 @@
       "region": "Bottom of the Well",
       "hint": "Defeat the big green flaming skull in Bottom of the Well.",
       "era": "child",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-49",
@@ -429,7 +429,7 @@
       "region": "Death Mountain Crater / Fire Temple",
       "hint": "Defeat a red fiery skull bouncing out of the lava.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-50",
@@ -437,7 +437,7 @@
       "region": "Spirit Temple",
       "hint": "Defeat a white flying skull in the Spirit Temple.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-51",
@@ -445,7 +445,7 @@
       "region": "Hyrule Field / Zora's River",
       "hint": "Defeat a blue Tektite, the spider-crab that hops on water.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-52",
@@ -453,7 +453,7 @@
       "region": "Water Temple",
       "hint": "Win the mirror duel in the misty room of the Water Temple.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-53",
@@ -461,7 +461,7 @@
       "region": "Bottom of the Well / Shadow Temple",
       "hint": "Let one of its hands grab you so the head comes out, then strike the head.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-54",
@@ -469,7 +469,7 @@
       "region": "Fire Temple",
       "hint": "Defeat the fake door that drops on you in the Fire Temple.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-55",
@@ -477,7 +477,7 @@
       "region": "Spirit Temple",
       "hint": "Defeat the fake door in the Spirit Temple.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-56",
@@ -485,7 +485,7 @@
       "region": "Dodongo's Cavern / Fire Temple",
       "hint": "Defeat a flaming bat. Arrows or the slingshot work best.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-57",
@@ -493,7 +493,7 @@
       "region": "Ice Cavern",
       "hint": "Defeat a frosty bat in the Ice Cavern.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-58",
@@ -501,7 +501,7 @@
       "region": "Kakariko Graveyard",
       "hint": "One of the two composer-brother ghosts. Guides place it in Kakariko Graveyard; look for it there.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-59",
@@ -509,7 +509,7 @@
       "region": "Kakariko Graveyard",
       "hint": "One of the two composer-brother ghosts. Guides place it in Kakariko Graveyard; look for it there.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-60",
@@ -517,7 +517,7 @@
       "region": "Shadow Temple / Spirit Temple",
       "hint": "Break a pot that launches itself at you. Shield first, then it shatters.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-61",
@@ -525,7 +525,7 @@
       "region": "Fire Temple",
       "hint": "Destroy a floor tile that lifts off and flies at you.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-62",
@@ -533,7 +533,7 @@
       "region": "Gerudo's Fortress",
       "hint": "Beat a sword-wielding Gerudo guard while freeing the carpenters.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-63",
@@ -541,7 +541,7 @@
       "region": "Great Deku Tree",
       "hint": "Defeat a baby Gohma, the little spiders that hatch from eggs in the boss room.",
       "era": "child",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-64",
@@ -549,7 +549,7 @@
       "region": "Anywhere",
       "hint": "Defeat any Gold Skulltula. Your first token counts.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-65",
@@ -557,7 +557,7 @@
       "region": "Spirit Temple",
       "hint": "Defeat the Iron Knuckle on the throne just before the Spirit Temple boss.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-66",
@@ -565,7 +565,7 @@
       "region": "Ganon's Castle",
       "hint": "Defeat an Iron Knuckle inside Ganon's Castle.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-67",
@@ -573,7 +573,7 @@
       "region": "Haunted Wasteland / Desert Colossus",
       "hint": "Defeat one of the spinning sand creatures in the desert.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-68",
@@ -581,7 +581,7 @@
       "region": "Haunted Wasteland / Desert Colossus",
       "hint": "Defeat the big Leever that sometimes surfaces in the desert.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-69",
@@ -589,7 +589,7 @@
       "region": "Hyrule Field",
       "hint": "When a Peahat lands, it can drop small larvae. Defeat one.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-70",
@@ -597,7 +597,7 @@
       "region": "Hyrule Field",
       "hint": "Defeat a field Poe (not a Big Poe) roaming Hyrule Field.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-71",
@@ -605,7 +605,7 @@
       "region": "Jabu-Jabu's Belly",
       "hint": "Pop one of the floating bubbles inside Jabu-Jabu.",
       "era": "child",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-72",
@@ -613,7 +613,7 @@
       "region": "Lost Woods",
       "hint": "Attack the Skull Kid in the Lost Woods instead of befriending him.",
       "era": "child",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-73",
@@ -621,7 +621,7 @@
       "region": "Great Deku Tree / Death Mountain Trail",
       "hint": "Defeat a Skulltula that crawls on walls and vines.",
       "era": "both",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-74",
@@ -629,7 +629,7 @@
       "region": "Hyrule Field",
       "hint": "Defeat a skeleton that pops up in Hyrule Field at night.",
       "era": "child",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     },
     {
       "id": "enemy-75",
@@ -637,7 +637,7 @@
       "region": "Shadow Temple / Spirit Temple",
       "hint": "Defeat a Stalfos in the Shadow or Spirit Temple.",
       "era": "adult",
-      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list."
+      "remakeNote": "Per early guides: listed as a statue in Zelda Dungeon's remake Hall list, and also in GameWith's remake enemy list."
     }
   ],
   "trials": [
