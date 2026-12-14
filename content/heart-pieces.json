@@ -224,7 +224,8 @@
       "region": "Death Mountain Crater",
       "era": "child",
       "needs": "100 Rupees",
-      "hint": "Find the Business Scrub on the lower level, stun him, and buy the piece for 100 rupees."
+      "hint": "Find the Business Scrub on the lower level, stun him, and buy the piece for 100 rupees.",
+      "remakeNote": "Remake change, per early guides: this piece takes the place of the original's Ice Cavern Heart Piece, so there is no piece to hunt for in the Ice Cavern. Some lists still show the old spot — this one is the piece that counts."
     },
     {
       "id": "heart-29",
