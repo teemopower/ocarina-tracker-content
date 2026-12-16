@@ -62,6 +62,13 @@
       "body": "The Echo Gem (reward for 20 Skulltula tokens) chimes near any Gold Skulltula you still need. If it rings and you can't find one, that spider only comes out after dark — note the spot and return at night.",
       "tone": "calm",
       "icon": "clock"
+    },
+    {
+      "id": "hall-bottle",
+      "title": "Short a bottle? Try the Hall of Fallen Foes",
+      "body": "Per early guides, the Business Scrub on the left in the first trial's prep room hands over an Empty Bottle if you own fewer than five. You can leave the trial and keep it. Five is still the most you can carry, so this is a shortcut, not an extra — and an update could remove it.",
+      "tone": "calm",
+      "icon": "info"
     }
   ]
 }

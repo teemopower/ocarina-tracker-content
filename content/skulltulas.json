@@ -32,7 +32,7 @@
       "title": "Torch-room vines",
       "region": "Great Deku Tree",
       "era": "child",
-      "needs": "Fairy Slingshot",
+      "needs": "Fairy Slingshot, Deku Stick",
       "hint": "Past the burned webs, a regular skulltula guards a vine wall in the cave. Clear it first, climb up, and take the golden one waiting above."
     },
     {
@@ -82,8 +82,8 @@
       "region": "Lost Woods",
       "era": "adult",
       "needs": "Magic Bean (planted as a child)",
-      "nightOnly": true,
-      "hint": "As a child, plant a magic bean in the soft soil by the second Business Scrub. Come back as an adult, ride the sprout up, and grab the spider on the high ledge."
+      "hint": "As a child, plant a magic bean in the soft soil by the second Business Scrub. Come back as an adult, ride the sprout up, and grab the spider on the high ledge.",
+      "remakeNote": "Early guides for the remake don't mark this one as night-only. If you can't see it by day, try again after dark."
     },
     {
       "id": "skulltula-11",
@@ -96,27 +96,29 @@
     },
     {
       "id": "skulltula-12",
-      "title": "Tree by the Lon Lon Ranch gate",
+      "title": "Lone tree outside Kokiri Forest",
       "region": "Hyrule Field",
       "era": "child",
-      "hint": "Roll into the lone tree just outside the ranch gate. Something golden drops out of the branches."
+      "hint": "Step out of Kokiri Forest into the field and roll into the lone tree close by. The spider drops out of the branches.",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-13",
-      "title": "Stone circle grotto",
+      "title": "Grotto south of Lon Lon Ranch",
       "region": "Hyrule Field",
       "era": "both",
-      "needs": "Bombs",
-      "nightOnly": true,
-      "hint": "West of the field, near the road to Gerudo Valley, a ring of stones hides a hole. Bomb the ground inside the circle and drop in at night."
+      "needs": "Bombs, Boomerang or Hookshot",
+      "hint": "Well south of the ranch, bomb the cracked patch of ground and drop in. Beat the big skulltula, then look up: the golden one is high on the wall.",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-14",
-      "title": "Hollow by the Castle Town tree",
+      "title": "Grotto southeast of Lon Lon Ranch",
       "region": "Hyrule Field",
       "era": "both",
-      "needs": "Bombs",
-      "hint": "Bomb the base of the lone tree east of the Castle Town entrance to open a hole. The spider is down inside — a boomerang or hookshot pulls the token up."
+      "needs": "Bombs (visit as child, then adult)",
+      "hint": "Bomb the cracked ground southeast of the ranch. As a child, go in and beat the ordinary skulltula, then come back to the same grotto as an adult to collect the token.",
+      "remakeNote": "Per early guides this takes a visit at each age, child first."
     },
     {
       "id": "skulltula-15",
@@ -124,23 +126,24 @@
       "region": "Lon Lon Ranch",
       "era": "child",
       "nightOnly": true,
-      "hint": "At night, look at the window of the house next to the stable. The spider is clinging to the wall there."
+      "hint": "At night, look at the window of the house next to the stable. The spider is clinging to the wall there.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-16",
-      "title": "Wall by the stone tower",
+      "title": "Storage building at the far end",
       "region": "Lon Lon Ranch",
       "era": "child",
       "nightOnly": true,
-      "hint": "In the east part of the corral, the spider is on the wall by the tall stone tower. A slingshot seed brings it down."
+      "hint": "At night, go to the tall storage building at the far end of the ranch. The spider is up on the vines; a boomerang brings the token back.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-17",
-      "title": "Behind the corral shed",
+      "title": "Thin tree in the garden",
       "region": "Lon Lon Ranch",
       "era": "child",
-      "nightOnly": true,
-      "hint": "Walk around behind the shed at the back of the corral. The spider is on the wall there after dark."
+      "hint": "Follow the path on the left around the ranch buildings to the small garden and roll into the thin tree."
     },
     {
       "id": "skulltula-18",
@@ -170,8 +173,9 @@
       "title": "Arch by the lava pit",
       "region": "Ganon's Castle",
       "era": "adult",
-      "needs": "Longshot",
-      "hint": "Near the edge of the lava pit, behind the stone arch, the spider waits on the wall. A longshot pulls the token to you."
+      "needs": "Hookshot",
+      "hint": "Near the edge of the lava pit, on the stone arch in the ruins, the spider waits on the wall. The hookshot pulls the token to you.",
+      "remakeNote": "One early guide lists this as night-only, so try after dark if it isn't there."
     },
     {
       "id": "skulltula-22",
@@ -232,11 +236,13 @@
     },
     {
       "id": "skulltula-29",
-      "title": "Wall by the second row of graves",
+      "title": "Behind Dampé's hut",
       "region": "Kakariko Graveyard",
       "era": "child",
       "nightOnly": true,
-      "hint": "At night, check the wall to the right of the second row of graves. The spider is up on the stonework."
+      "hint": "At night, walk around to the back of Dampé's hut. The spider is on the wall, and a boomerang fetches the token.",
+      "needs": "Boomerang",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-30",
@@ -252,24 +258,26 @@
       "region": "Death Mountain Trail",
       "era": "both",
       "needs": "Bombs",
-      "nightOnly": true,
-      "hint": "Just past the trail entrance, bomb the cracked wall to open a small cave. The spider is inside, out at night."
+      "hint": "Near the Kakariko end of the trail, blow open the cracked wall. The spider is behind it.",
+      "remakeNote": "Early guides for the remake don't mark this one as night-only. If you can't see it by day, try again after dark."
     },
     {
       "id": "skulltula-32",
-      "title": "Behind the rock in the eruption area",
+      "title": "Dark boulder near the summit",
       "region": "Death Mountain Trail",
       "era": "adult",
-      "nightOnly": true,
-      "hint": "Higher up the trail where rocks rain down, a spider hides behind a boulder. Clear the rock and grab it after dark."
+      "hint": "From the top of the trail by the crater entrance, hop down a little and smash the dark boulder with the hammer. The spider is behind it.",
+      "needs": "Megaton Hammer",
+      "remakeNote": "Early guides for the remake don't mark this one as night-only. If you can't see it by day, try again after dark."
     },
     {
       "id": "skulltula-33",
-      "title": "Ledge above Dodongo's Cavern",
+      "title": "Dark boulder outside Goron City",
       "region": "Death Mountain Trail",
       "era": "adult",
-      "nightOnly": true,
-      "hint": "On the ledge above the cavern entrance, behind another rock, the last trail spider waits. Night only."
+      "hint": "Just outside the entrance to Goron City, break the dark boulder with the hammer to uncover the spider.",
+      "needs": "Megaton Hammer",
+      "remakeNote": "Early guides for the remake don't mark this one as night-only. If you can't see it by day, try again after dark."
     },
     {
       "id": "skulltula-34",
@@ -305,26 +313,31 @@
     },
     {
       "id": "skulltula-38",
-      "title": "Tree at the river entrance",
+      "title": "Soft soil by the bean seller",
       "region": "Zora's River",
       "era": "child",
-      "hint": "Roll into the tree at the entrance to the river. The spider drops from the branches."
+      "hint": "Release a bottled bug on the soft-soil patch next to the Magic Bean seller and the spider crawls out.",
+      "needs": "Bottle with a bug",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-39",
-      "title": "Ladder at the waterfall base",
+      "title": "Platform near the end of the river",
       "region": "Zora's River",
       "era": "child",
       "nightOnly": true,
-      "hint": "At night, the spider is on the ladder at the base of the waterfall. A slingshot seed brings it down."
+      "hint": "Follow the river up toward Zora's Domain. At night the spider is on the side of a raised platform near the waterfall; use the boomerang to collect the token.",
+      "needs": "Boomerang",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-40",
-      "title": "Ledge between the tall walls",
+      "title": "High cliff before the last bridge",
       "region": "Zora's River",
       "era": "adult",
       "nightOnly": true,
-      "hint": "On the west side of the river, a narrow stretch runs between two tall walls. Climb onto the ledge on the east side of those walls, then up the ladder at its end — the spider is on the wall near the ladder."
+      "hint": "Before you reach the last bridge, look for the spider high on the cliff at night. Hookshot it down. If it's out of reach, a bean planted here as a child gives you a lift.",
+      "needs": "Hookshot"
     },
     {
       "id": "skulltula-41",
@@ -332,7 +345,8 @@
       "region": "Zora's River",
       "era": "adult",
       "nightOnly": true,
-      "hint": "Stand in front of the waterfall that leads to Zora's Domain, then turn around. The spider is on the wall up ahead."
+      "hint": "Stand in front of the waterfall that leads to Zora's Domain, then turn around. The spider is on the wall up ahead.",
+      "needs": "Hookshot"
     },
     {
       "id": "skulltula-42",
@@ -340,22 +354,24 @@
       "region": "Zora's Domain",
       "era": "adult",
       "nightOnly": true,
-      "hint": "As an adult, the waterfall is frozen. The spider is on the wall to the left of the top of the frozen fall."
+      "hint": "As an adult, the waterfall is frozen. The spider is on the wall to the left of the top of the frozen fall.",
+      "needs": "Hookshot"
     },
     {
       "id": "skulltula-43",
-      "title": "Tree by the bombable wall",
+      "title": "Thin tree at the south end",
       "region": "Zora's Fountain",
       "era": "child",
-      "hint": "Roll into the tree by the cracked wall in the fountain area. The spider falls out."
+      "hint": "Roll into the lone thin tree at the south end of the fountain area. The spider falls out."
     },
     {
       "id": "skulltula-44",
-      "title": "Wall by the southeast log",
+      "title": "Cliff above the slanted ruins",
       "region": "Zora's Fountain",
       "era": "child",
       "nightOnly": true,
-      "hint": "Follow the log to the southeast corner of the fountain. The spider is on the wall near the end of it."
+      "hint": "South of Jabu-Jabu, climb the tilted ruins at night and look at the cliff wall. A boomerang brings the token back.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-45",
@@ -376,11 +392,11 @@
     },
     {
       "id": "skulltula-47",
-      "title": "Small island in the lake",
+      "title": "Crawlspace in the southwest",
       "region": "Lake Hylia",
       "era": "child",
-      "nightOnly": true,
-      "hint": "At night, the spider is on a small square island near the middle of the lake. Swim out to it."
+      "hint": "At the far southwest of the lake, find the ledge with a small hole in the cliff and crawl through as a child. The spider is inside.",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-48",
@@ -388,7 +404,8 @@
       "region": "Lake Hylia",
       "era": "child",
       "nightOnly": true,
-      "hint": "Walk around to the back wall of the laboratory. The spider is up on the wall after dark."
+      "hint": "Walk around to the back wall of the laboratory. The spider is up on the wall after dark.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-49",
@@ -404,23 +421,25 @@
       "region": "Lake Hylia",
       "era": "adult",
       "nightOnly": true,
-      "hint": "On the island where the Water Temple sits, the spider is in the tree on top. Hookshot or shoot it down at night."
+      "hint": "On the central island, the spider is at the top of the bare tree. Pull it down at night with the longshot.",
+      "needs": "Longshot"
     },
     {
       "id": "skulltula-51",
-      "title": "Water spout by the first bridge",
+      "title": "Under the wooden bridge",
       "region": "Gerudo Valley",
       "era": "child",
       "nightOnly": true,
-      "hint": "At night, the spider is on the water spout beside the first bridge across the valley."
+      "hint": "At night, the spider is on the wall below the wooden bridge. Use the boomerang to bring the token up.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-52",
-      "title": "Soft soil below the second bridge",
+      "title": "Soft soil on the river ledge",
       "region": "Gerudo Valley",
       "era": "child",
-      "needs": "Bottle with a bug",
-      "hint": "Down by the river below the second bridge, a soft-soil patch hides a spider. Release a bug on it."
+      "needs": "Bottle with a bug, a cucco",
+      "hint": "Grab a cucco at the valley entrance and glide down to the ledge by the waterfall. Release a bug on the soft soil there."
     },
     {
       "id": "skulltula-53",
@@ -428,16 +447,17 @@
       "region": "Gerudo Valley",
       "era": "adult",
       "nightOnly": true,
-      "hint": "As an adult at night, check behind the carpenter's tent in the valley. The spider is on the back of it."
+      "hint": "As an adult at night, check behind the carpenter's tent in the valley. The spider is on the back of it.",
+      "needs": "Longshot"
     },
     {
       "id": "skulltula-54",
       "title": "On the rock arch",
       "region": "Gerudo Valley",
       "era": "adult",
-      "needs": "Hookshot",
+      "needs": "Longshot",
       "nightOnly": true,
-      "hint": "The spider sits on the big rock arch spanning the valley. Hookshot it down after dark."
+      "hint": "The spider sits on the big rock arch near the carpenters' tent. Pull it down with the longshot after dark."
     },
     {
       "id": "skulltula-55",
@@ -453,9 +473,9 @@
       "title": "Far target in the archery range",
       "region": "Gerudo Fortress",
       "era": "adult",
-      "needs": "Fairy Bow",
+      "needs": "Hookshot or Longshot",
       "nightOnly": true,
-      "hint": "In the horseback archery range, the spider is on the farthest target. An arrow brings it down."
+      "hint": "In the horseback archery range, go on foot at night and check behind the farthest target. Use the hookshot or longshot to reach it."
     },
     {
       "id": "skulltula-57",
@@ -474,11 +494,13 @@
     },
     {
       "id": "skulltula-59",
-      "title": "Tree by the empty pond",
+      "title": "North cliff wall",
       "region": "Desert Colossus",
       "era": "adult",
       "nightOnly": true,
-      "hint": "At night, the spider is in the tree beside the dry pond at the Colossus."
+      "hint": "At night, the spider is high on the cliff along the north side of the Colossus. You need the longshot to reach it.",
+      "needs": "Longshot",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-60",
@@ -499,33 +521,36 @@
     },
     {
       "id": "skulltula-62",
-      "title": "Vines above the bombed stairs",
+      "title": "Grating above the big staircase",
       "region": "Dodongo's Cavern",
       "era": "child",
-      "hint": "At the top of the room with the stairs you bombed, the spider is on the vines on the second floor."
+      "hint": "Lower the big staircase, climb to the top and look for the grating with vines. Shoot the spider with the slingshot.",
+      "needs": "Fairy Slingshot"
     },
     {
       "id": "skulltula-63",
-      "title": "Block-and-wall room",
+      "title": "Two-Dodongo room",
       "region": "Dodongo's Cavern",
       "era": "child",
       "needs": "Bombs",
-      "hint": "Push the block against the bombable wall to open a new room on the first floor. The spider is inside."
+      "hint": "In the round upper room with two Dodongos, the spider is hidden behind the rock pillar in the middle.",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-64",
-      "title": "Alcove above the stairs",
+      "title": "Past the giant skull's mouth",
       "region": "Dodongo's Cavern",
-      "era": "adult",
-      "needs": "Longshot",
-      "hint": "Set off the bombs to lower the stairs, then use the longshot to hit the spider in the alcove above them."
+      "era": "child",
+      "needs": "Bombs",
+      "hint": "Go through the giant skull's mouth into the round chamber beyond. The spider is on the wall beside an Armos.",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-65",
       "title": "Scarecrow ledge",
       "region": "Dodongo's Cavern",
       "era": "adult",
-      "needs": "Scarecrow's Song",
+      "needs": "Scarecrow's Song, Hookshot",
       "hint": "Back in the baby dodongo room, play the Scarecrow's Song to summon the scarecrow and reach the ledge where the spider sits."
     },
     {
@@ -540,21 +565,24 @@
       "title": "Wall by the drop-down hole",
       "region": "Jabu-Jabu's Belly",
       "era": "child",
-      "hint": "Drop down the hole into the lower room. The spider is on a wall on the first basement floor."
+      "hint": "Drop down the hole into the lower room. The spider is on a wall on the first basement floor.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-68",
       "title": "Wall near the first one",
       "region": "Jabu-Jabu's Belly",
       "era": "child",
-      "hint": "Not far from the last one, on another wall on the same basement floor, a second spider waits."
+      "hint": "Not far from the last one, on another wall on the same basement floor, a second spider waits.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-69",
       "title": "Vines to the web wall",
       "region": "Jabu-Jabu's Belly",
       "era": "child",
-      "hint": "On the first floor, climb the vines leading up to the spiderweb wall. The golden spider is on the vines."
+      "hint": "On the first floor, climb the vines leading up to the spiderweb wall. The golden spider is on the vines.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-70",
@@ -569,36 +597,42 @@
       "title": "Wall by the central stairs",
       "region": "Forest Temple",
       "era": "adult",
-      "hint": "In the central room on the first floor, the spider is on the wall next to the stairs."
+      "hint": "In the central room on the first floor, the spider is on the wall next to the stairs.",
+      "needs": "Hookshot"
     },
     {
       "id": "skulltula-72",
-      "title": "Chest ledge in the east courtyard",
+      "title": "Northwest courtyard ledge",
       "region": "Forest Temple",
       "era": "adult",
       "needs": "Hookshot",
-      "hint": "In the east courtyard, hookshot onto the front of the small chest sitting on a ledge. The spider is up there with it."
+      "hint": "In the northwest courtyard, the spider is on the wall by a high ledge. Reach it with the hookshot.",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-73",
-      "title": "End of the west courtyard walkway",
+      "title": "Northeast courtyard balcony",
       "region": "Forest Temple",
       "era": "adult",
-      "hint": "Follow the stone walkway above the west courtyard to its end. The spider is on the wall there."
+      "hint": "In the northeast courtyard, play the Scarecrow's Song and hookshot up to the balcony on the east side. The spider is up there.",
+      "needs": "Scarecrow's Song, Hookshot",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-74",
       "title": "Rotating room",
       "region": "Forest Temple",
       "era": "adult",
-      "hint": "In the room that can be rotated, on the second basement floor, the spider is on the wall."
+      "hint": "In the room that can be rotated, on the second basement floor, the spider is on the wall.",
+      "needs": "Hookshot"
     },
     {
       "id": "skulltula-75",
       "title": "Like Like room wall",
       "region": "Fire Temple",
       "era": "adult",
-      "hint": "In the room with the Like Like and the floating tiles on the first floor, the spider is on the wall."
+      "hint": "In the first-floor lava chamber, play the Song of Time to open the way to the northeast room. The spider is inside, past the floating tiles and the Like Like.",
+      "needs": "Song of Time"
     },
     {
       "id": "skulltula-76",
@@ -613,7 +647,7 @@
       "title": "Scarecrow room",
       "region": "Fire Temple",
       "era": "adult",
-      "needs": "Scarecrow's Song",
+      "needs": "Scarecrow's Song, Hookshot",
       "hint": "Play the Scarecrow's Song in the boulder room to reach a new ledge on the fourth floor. The spider is up there."
     },
     {
@@ -621,14 +655,16 @@
       "title": "Circular rupee room",
       "region": "Fire Temple",
       "era": "adult",
-      "hint": "In the large circular room on the fifth floor, the spider is on the wall near the pile of rupees."
+      "hint": "In the large circular room on the fifth floor, the spider is on the wall near the pile of rupees.",
+      "needs": "Hookshot"
     },
     {
       "id": "skulltula-79",
       "title": "Rooms past the totem",
       "region": "Fire Temple",
       "era": "adult",
-      "hint": "From the first room of the dungeon, head through the rooms beyond the totem. The spider is on the first floor there."
+      "hint": "Back on the first floor, use the hammer to clear the way into the northwest rooms near the entrance. The spider is in there, past the tiles and the Like Like.",
+      "needs": "Megaton Hammer"
     },
     {
       "id": "skulltula-80",
@@ -639,10 +675,11 @@
     },
     {
       "id": "skulltula-81",
-      "title": "Falling-icicle room",
+      "title": "Compass room",
       "region": "Ice Cavern",
       "era": "adult",
-      "hint": "In the room with the falling icicles, the compass, and a heart piece, the spider is on the wall."
+      "hint": "In the side room where you find the compass, the spider is on the wall. Watch for falling icicles.",
+      "needs": "Hookshot"
     },
     {
       "id": "skulltula-82",
@@ -653,32 +690,37 @@
     },
     {
       "id": "skulltula-83",
-      "title": "Under the cracked floor",
+      "title": "Behind the cracked east wall",
       "region": "Water Temple",
       "era": "adult",
-      "needs": "Bombs",
-      "hint": "Bomb the cracked floor on the first floor, then spin-attack the gate to reach the spider below."
+      "needs": "Bombs, Longshot",
+      "hint": "In the east room on the middle level, bomb the cracked wall. The spider is in the space behind it.",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-84",
       "title": "Corner of the vortex creek",
       "region": "Water Temple",
       "era": "adult",
-      "hint": "In a corner of the swirling creek on the first floor, the spider is on the wall."
+      "hint": "After the Dark Link fight, follow the whirlpool channel. The spider is on the wall along the way.",
+      "needs": "Longshot, Iron Boots"
     },
     {
       "id": "skulltula-85",
-      "title": "North wall of the falling-platform room",
+      "title": "Basement room",
       "region": "Water Temple",
       "era": "adult",
-      "hint": "In the room with the platforms that drop away beside the waterfall, on the third floor, the spider is on the north wall."
+      "hint": "Sink to the basement with the Iron Boots and check the rooms around the base of the central tower, starting on the east side.",
+      "needs": "Iron Boots, Hookshot",
+      "remakeNote": "Early guides disagree on the exact room: one says the tower's basement, another the basement's east room."
     },
     {
       "id": "skulltula-86",
       "title": "Wall behind the boulder run",
       "region": "Water Temple",
       "era": "adult",
-      "hint": "On the first floor, where boulders roll down the slope, the spider is on the wall behind the run."
+      "hint": "On the first floor, where boulders roll down the slope, the spider is on the wall behind the run.",
+      "needs": "Longshot"
     },
     {
       "id": "skulltula-87",
@@ -728,10 +770,12 @@
     },
     {
       "id": "skulltula-93",
-      "title": "Flaming-skull room",
+      "title": "Fan corridor",
       "region": "Shadow Temple",
       "era": "adult",
-      "hint": "In the room with a single flaming skull on the fourth basement floor, the spider is on the wall."
+      "hint": "In the corridor where big fans blow you around, the spider is on the wall. Iron Boots keep you steady while you aim.",
+      "needs": "Longshot, Iron Boots",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-94",
@@ -746,28 +790,32 @@
       "title": "Three flaming skulls room",
       "region": "Shadow Temple",
       "era": "adult",
-      "hint": "In the room with three spinning flaming skulls on the fourth basement floor, the spider is on the wall."
+      "hint": "In the room with the spinning skull pots, the spider is behind them. Throw bombs in to break the pots.",
+      "needs": "Bombs"
     },
     {
       "id": "skulltula-96",
       "title": "Grating wall",
       "region": "Spirit Temple",
       "era": "child",
-      "hint": "On the first floor of the child side, the spider is on the grating wall."
+      "hint": "On the first floor of the child side, the spider is on the grating wall.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-97",
-      "title": "Opposite the brick climbing wall",
+      "title": "Statue room, northeast side",
       "region": "Spirit Temple",
       "era": "child",
-      "hint": "On the first floor, across from the brick wall you climb, the spider is on the opposite wall."
+      "hint": "From the child side, go into the big statue room and check the wall behind the statue, toward the northeast corner.",
+      "remakeNote": "Location corrected to match early guides for the remake. One guide uses a Bombchu to reach it."
     },
     {
       "id": "skulltula-98",
       "title": "Above the door before Iron Knuckle",
       "region": "Spirit Temple",
       "era": "child",
-      "hint": "In the corridor just before the Iron Knuckle fight, the spider is above the doorway."
+      "hint": "In the corridor just before the Iron Knuckle fight, the spider is above the doorway.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-99",
@@ -781,7 +829,7 @@
       "title": "Statue room, third floor",
       "region": "Spirit Temple",
       "era": "adult",
-      "needs": "Scarecrow's Song",
+      "needs": "Scarecrow's Song, Longshot",
       "hint": "In the big statue room on the third floor, play the Scarecrow's Song to reach the high ledge where the spider waits."
     }
   ]
