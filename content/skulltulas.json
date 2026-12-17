@@ -464,9 +464,10 @@
       "title": "Rock wall above the fortress",
       "region": "Gerudo Fortress",
       "era": "adult",
-      "needs": "Hookshot",
+      "needs": "Hookshot or Longshot",
       "nightOnly": true,
-      "hint": "High on the rock wall above the fortress, a spider waits at night. Pull it down with the hookshot."
+      "hint": "High on the rock wall above the top of the fortress, a spider waits at night. Pull it down from the roof; the Longshot gives you the safest reach.",
+      "remakeNote": "Early guides disagree on whether the Hookshot reaches or you need the Longshot."
     },
     {
       "id": "skulltula-56",
@@ -671,7 +672,8 @@
       "title": "Silver rupee room",
       "region": "Ice Cavern",
       "era": "adult",
-      "hint": "In the room with the silver rupees, the spider hides behind the icicles. Break them to reveal it."
+      "hint": "In the room with the spinning blade and the silver rupees, look high on the wall. Icicles can hide it, so break them if you can't see it.",
+      "needs": "Hookshot"
     },
     {
       "id": "skulltula-81",
@@ -686,16 +688,17 @@
       "title": "Block puzzle room",
       "region": "Ice Cavern",
       "era": "adult",
-      "hint": "In the block puzzle room, the spider is on the wall. Clear the puzzle and it is easy to spot."
+      "hint": "In the sliding ice-block puzzle room, stop near the entrance and look up. The spider is high up, so pull it down with the hookshot.",
+      "needs": "Hookshot"
     },
     {
       "id": "skulltula-83",
       "title": "Behind the cracked east wall",
       "region": "Water Temple",
       "era": "adult",
-      "needs": "Bombs, Longshot",
-      "hint": "In the east room on the middle level, bomb the cracked wall. The spider is in the space behind it.",
-      "remakeNote": "Location corrected to match early guides for the remake."
+      "needs": "Bombs or Bombchus, Iron Boots",
+      "hint": "Set the water to the middle level and go to the blue-lit east room. Blow open the cracked wall there; the spider is in the space behind it.",
+      "remakeNote": "Location corrected to match early guides for the remake. One guide also brings the Longshot."
     },
     {
       "id": "skulltula-84",
@@ -710,9 +713,9 @@
       "title": "Basement room",
       "region": "Water Temple",
       "era": "adult",
-      "hint": "Sink to the basement with the Iron Boots and check the rooms around the base of the central tower, starting on the east side.",
+      "hint": "Go into the central tower, sink to the basement with the Iron Boots on, and follow the path from there. The spider is in a small chamber on the east side.",
       "needs": "Iron Boots, Hookshot",
-      "remakeNote": "Early guides disagree on the exact room: one says the tower's basement, another the basement's east room."
+      "remakeNote": "Per early guides, the way in is down through the central tower. They differ on the water level: raise it to at least the middle level."
     },
     {
       "id": "skulltula-86",
@@ -735,7 +738,7 @@
       "title": "Locked room, center hall",
       "region": "Bottom of the Well",
       "era": "child",
-      "needs": "Song of Storms",
+      "needs": "Song of Storms, Boomerang",
       "hint": "Drain the well with the Song of Storms, then enter the locked room off the center hall on the first floor. The spider is inside."
     },
     {
@@ -743,7 +746,7 @@
       "title": "Second locked room",
       "region": "Bottom of the Well",
       "era": "child",
-      "needs": "Song of Storms",
+      "needs": "Song of Storms, Boomerang, Lens of Truth",
       "hint": "Another locked room off the same center hall holds a second spider. Bring the Lens of Truth — the way is hidden."
     },
     {
@@ -751,7 +754,8 @@
       "title": "Like Like room",
       "region": "Bottom of the Well",
       "era": "child",
-      "hint": "In the room with the Like Like on the first floor, the spider is on the wall. Deal with the Like Like first."
+      "hint": "In the room with the Like Like on the first floor, the spider is on the wall. Deal with the Like Like first.",
+      "needs": "Boomerang"
     },
     {
       "id": "skulltula-91",
@@ -766,7 +770,8 @@
       "title": "Cell in the spike room",
       "region": "Shadow Temple",
       "era": "adult",
-      "hint": "In the room with the falling spikes, check the cell at the side. The spider is inside it."
+      "hint": "In the room with the falling spikes, use the movable block to climb up, then check the cell at the far side. The spider is inside it.",
+      "needs": "Longshot"
     },
     {
       "id": "skulltula-93",
@@ -782,7 +787,7 @@
       "title": "Ghost-ship room",
       "region": "Shadow Temple",
       "era": "adult",
-      "needs": "Scarecrow's Song",
+      "needs": "Scarecrow's Song, Longshot",
       "hint": "Where the ghost ship first appears, play the Scarecrow's Song to reach the ledge. The spider is up there."
     },
     {
@@ -807,7 +812,7 @@
       "region": "Spirit Temple",
       "era": "child",
       "hint": "From the child side, go into the big statue room and check the wall behind the statue, toward the northeast corner.",
-      "remakeNote": "Location corrected to match early guides for the remake. One guide uses a Bombchu to reach it."
+      "remakeNote": "Location corrected to match early guides for the remake. Most guides need no special item here; one uses a Bombchu."
     },
     {
       "id": "skulltula-98",
@@ -822,7 +827,8 @@
       "title": "Niche in the boulder room",
       "region": "Spirit Temple",
       "era": "adult",
-      "hint": "In the rolling-boulder room on the first floor of the adult side, the spider hides in a wall niche."
+      "hint": "In the rolling-boulder room on the first floor of the adult side, play the Song of Time to move the blue block. The spider is in the alcove it was covering.",
+      "needs": "Song of Time"
     },
     {
       "id": "skulltula-100",
