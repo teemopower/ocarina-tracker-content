@@ -1,7 +1,7 @@
 {
   "id": "fairy",
   "title": "Fairy Thoughts",
-  "subtitle": "23 thoughts · new in the remake",
+  "subtitle": "24 thoughts · new in the remake",
   "icon": "sparkles",
   "items": [
     {
@@ -34,10 +34,19 @@
     },
     {
       "id": "fairy-05",
-      "title": "Gossip Stone grotto south of the ranch",
+      "title": "Gossip Stone grotto south of the ranch (child)",
       "region": "Hyrule Field",
-      "era": "both",
-      "hint": "South of the ranch, a grotto with a gossip stone hides a mark inside. As a child, clear the Skulltula off the wall; come back as an adult and the fairy has caught the golden bug — break the crate below for its token."
+      "era": "child",
+      "hint": "South of the ranch, a grotto with a gossip stone hides a mark inside. The fairy has spotted a golden bug but is scared of the Skulltula on the wall. Clear it off, then come back as an adult for a second thought here.",
+      "remakeNote": "Per early guides, this mark holds a different thought at each age, so the list now counts them separately."
+    },
+    {
+      "id": "fairy-24",
+      "title": "Gossip Stone grotto south of the ranch (adult)",
+      "region": "Hyrule Field",
+      "era": "adult",
+      "hint": "Return to the same gossip stone grotto as an adult, after clearing the wall Skulltula as a child. The fairy has caught the golden bug — break the crate below for its token.",
+      "remakeNote": "Per early guides, this mark holds a different thought at each age, so the list now counts them separately."
     },
     {
       "id": "fairy-06",

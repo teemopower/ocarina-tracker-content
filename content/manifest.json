@@ -1,7 +1,7 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-16",
-  "totalItems": 277,
+  "version": 12,
+  "updatedAt": "2026-12-17",
+  "totalItems": 278,
   "lists": [
     {
       "id": "skulltulas",
@@ -37,7 +37,7 @@
       "id": "fairy",
       "title": "Fairy Thoughts",
       "file": "content/fairy-thoughts.json",
-      "count": 23
+      "count": 24
     },
     {
       "id": "fountains",
