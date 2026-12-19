@@ -29,8 +29,9 @@
       "id": "fairy-04",
       "title": "Ruins by the ranch fence",
       "region": "Hyrule Field",
-      "era": "child",
-      "hint": "Round the outside of Lon Lon Ranch to the ruins at its southwest corner, at the foot of an ivy-covered wall. Play the Sun’s Song beside the mark to restore health and magic."
+      "era": "both",
+      "hint": "Round the outside of Lon Lon Ranch to the ruins at its southwest corner, at the foot of an ivy-covered wall. Play the Sun’s Song beside the mark to restore health and magic.",
+      "remakeNote": "Per early guides, this thought can be found at either age."
     },
     {
       "id": "fairy-05",
@@ -94,15 +95,17 @@
       "id": "fairy-12",
       "title": "Glowing stone in the Royal Family’s Tomb",
       "region": "Kakariko Graveyard",
-      "era": "child",
-      "hint": "Inside the Royal Family’s Tomb, a glowing blue stone in the inner room holds a thought about a song carved on a monument. Play the Sun’s Song here to restore health and magic."
+      "era": "both",
+      "hint": "Inside the Royal Family’s Tomb, a glowing blue stone in the inner room holds a thought about a song carved on a monument. Play the Sun’s Song here to restore health and magic.",
+      "remakeNote": "Per early guides, this thought can be found at either age."
     },
     {
       "id": "fairy-13",
       "title": "Broken stones at the tomb entrance",
       "region": "Kakariko Graveyard",
-      "era": "child",
-      "hint": "Among the broken stones by the entrance of the Royal Family’s Tomb, a child hears that the Sun’s Song freezes ReDeads in place."
+      "era": "both",
+      "hint": "Among the broken stones by the entrance of the Royal Family’s Tomb, a fairy remembers being chased by a monster until someone sang. The clue: the Sun’s Song freezes ReDeads in place.",
+      "remakeNote": "Per early guides, this thought can be found at either age."
     },
     {
       "id": "fairy-14",
