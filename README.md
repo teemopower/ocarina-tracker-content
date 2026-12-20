@@ -1,4 +1,35 @@
-# Ocarina Tracker — checklist content
+<p align="center">
+  <a href="https://adaptappsai.com/ocarina-tracker/ocarina-of-time-100-percent-checklist/"><img src="https://adaptappsai.com/ocarina-tracker/ocarina-of-time-100-percent-checklist/assets/icon.png" width="120" alt="Ocarina Tracker icon"></a>
+</p>
+
+# Ocarina Tracker: 100% Guide
+
+**An unofficial fan-made 100% checklist for the Ocarina of Time remake on Nintendo Switch 2.** Track every Gold Skulltula, Heart Piece, bottle, mask and more, sorted by list and by area, so you always know what's left and where to go next.
+
+<p>
+  <a href="https://apps.apple.com/us/app/ocarina-tracker-100-guide/id6843240197"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" height="60" alt="Download on the App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.ocarina.tracker"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60" alt="Get it on Google Play"></a>
+</p>
+
+**Website and guide:** [Ocarina of Time 100% checklist: every Gold Skulltula and Heart Piece](https://adaptappsai.com/ocarina-tracker/ocarina-of-time-100-percent-checklist/) · [All Adaptation Apps](https://adaptappsai.com/)
+
+<p>
+  <img src="https://adaptappsai.com/ocarina-tracker/ocarina-of-time-100-percent-checklist/assets/shot-1.jpg" width="220" alt="Ocarina Tracker screenshot">
+  <img src="https://adaptappsai.com/ocarina-tracker/ocarina-of-time-100-percent-checklist/assets/shot-2.jpg" width="220" alt="Ocarina Tracker screenshot">
+  <img src="https://adaptappsai.com/ocarina-tracker/ocarina-of-time-100-percent-checklist/assets/shot-3.jpg" width="220" alt="Ocarina Tracker screenshot">
+</p>
+
+- Gold Skulltulas, each with a hint and what you need to reach it
+- Heart Pieces, Bottles, Masks, the Trading Quest, Fairy Thoughts and Great Fairy Fountains
+- An Areas tab that shows everything left in each place, and Young/Adult switching to see what you can grab right now
+- Search across every list, and checklists that update on their own when the remake is patched
+- No account or sign-in; your progress stays on your device and works offline
+
+Ocarina Tracker is not affiliated with or endorsed by Nintendo. Every checklist is fan-written in our own words, with original art.
+
+---
+
+## About this repository: Ocarina Tracker checklist content
 
 Public checklist content for **Ocarina Tracker**, the unofficial fan checklist
 app for the Ocarina of Time remake (Switch 2). The app downloads these files
@@ -200,3 +231,7 @@ Or paste the file into any online JSON validator.
   Bump `version` after editing. A bad notes file never blocks a checklist update.
 
 Always bump `version` — phones only download when it goes up.
+
+---
+
+Made by **Adaptation Apps**.
