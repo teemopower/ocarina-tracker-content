@@ -763,22 +763,23 @@
       "region": "Shadow Temple",
       "era": "adult",
       "needs": "Lens of Truth",
-      "hint": "In the room with the invisible spinning blade on the fourth basement floor, the spider is on the wall. The Lens of Truth shows the way."
+      "hint": "In the invisible scythe room, defeat the Like Like and the fire bats to open the east door. The spider is on the wall between two chests. Use the Lens of Truth to get past the hidden blades.",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-92",
       "title": "Cell in the spike room",
       "region": "Shadow Temple",
       "era": "adult",
-      "hint": "In the room with the falling spikes, use the movable block to climb up, then check the cell at the far side. The spider is inside it.",
-      "needs": "Longshot"
+      "hint": "Push the block to the spot between the two torches and climb it. The spider is high on the far wall. Ride the falling spike traps up to reach it. Some guides use the Longshot instead.",
+      "remakeNote": "Per early guides; most say no special item is needed."
     },
     {
       "id": "skulltula-93",
       "title": "Fan corridor",
       "region": "Shadow Temple",
       "era": "adult",
-      "hint": "In the corridor where big fans blow you around, the spider is on the wall. Iron Boots keep you steady while you aim.",
+      "hint": "In the corridor where fans push you back, Longshot to the ceiling target with Iron Boots on. Then look down into the gap just before the last fan. The spider is below you.",
       "needs": "Longshot, Iron Boots",
       "remakeNote": "Location corrected to match early guides for the remake."
     },
@@ -795,8 +796,9 @@
       "title": "Three flaming skulls room",
       "region": "Shadow Temple",
       "era": "adult",
-      "hint": "In the room with the spinning skull pots, the spider is behind them. Throw bombs in to break the pots.",
-      "needs": "Bombs"
+      "hint": "After the ghost ship ride, use the Lens of Truth in the maze room and take the west exit. Bomb the three spinning skull pots. The spider appears after the last one breaks.",
+      "needs": "Lens of Truth, Bombs",
+      "remakeNote": "Location corrected to match early guides for the remake."
     },
     {
       "id": "skulltula-96",
