@@ -1,0 +1,68 @@
+{
+  "id": "sidequests",
+  "title": "Side Quests",
+  "subtitle": "7 side quests · Threads of Time log",
+  "icon": "route",
+  "items": [
+    {
+      "id": "sidequest-01",
+      "title": "Malon's Friend",
+      "region": "Lon Lon Ranch",
+      "era": "both",
+      "hint": "Talk to Malon at the ranch as a child to start it (some guides say wake Talon at the castle first). It wraps up as an adult when you win Epona.",
+      "remakeNote": "New to the remake: one of the 7 side quests in the Threads of Time quest log, per early guides (Game8, Zelda Wiki)."
+    },
+    {
+      "id": "sidequest-02",
+      "title": "A Song of the Royal Family",
+      "region": "Kakariko Graveyard",
+      "era": "child",
+      "needs": "Zelda's Lullaby",
+      "hint": "Play Zelda's Lullaby on the royal tombstone in the graveyard and head down into the tomb. Finishing it earns the Sun's Song.",
+      "remakeNote": "New to the remake: one of the 7 side quests in the Threads of Time quest log, per early guides (Game8, Zelda Wiki)."
+    },
+    {
+      "id": "sidequest-03",
+      "title": "Happy Mask Shopkeeper",
+      "region": "Kakariko Village",
+      "era": "child",
+      "hint": "Starts when you talk to the guard by the Death Mountain gate in Kakariko. Sell every borrowed mask to finish it and get the Mask of Truth.",
+      "remakeNote": "New to the remake: one of the 7 side quests in the Threads of Time quest log, per early guides (Game8, Zelda Wiki)."
+    },
+    {
+      "id": "sidequest-04",
+      "title": "To the Great Fairy",
+      "region": "Death Mountain Trail",
+      "era": "both",
+      "needs": "Bombs, Zelda's Lullaby, Golden Gauntlets",
+      "hint": "Darunia points you to the Great Fairies after the Fire stone. Visit all six fountains: three as a child, three as an adult (the last needs the Golden Gauntlets).",
+      "remakeNote": "New to the remake: one of the 7 side quests in the Threads of Time quest log, per early guides (Game8, Zelda Wiki)."
+    },
+    {
+      "id": "sidequest-05",
+      "title": "Stir the Scarecrow's Soul!",
+      "region": "Lake Hylia",
+      "era": "both",
+      "needs": "Ocarina",
+      "hint": "Teach the scarecrow at Lake Hylia a tune as a child, then play the same tune for it as an adult to earn the Scarecrow's Song.",
+      "remakeNote": "New to the remake: one of the 7 side quests in the Threads of Time quest log, per early guides (Game8, Zelda Wiki)."
+    },
+    {
+      "id": "sidequest-06",
+      "title": "From a Pocket Egg Comes...",
+      "region": "Kakariko Village",
+      "era": "adult",
+      "hint": "The Cucco Lady starts the adult trading chain. Follow it all the way to Biggoron's Sword to close this quest.",
+      "remakeNote": "New to the remake: one of the 7 side quests in the Threads of Time quest log, per early guides (Game8, Zelda Wiki)."
+    },
+    {
+      "id": "sidequest-07",
+      "title": "Broken Windmill, Dry Well",
+      "region": "Kakariko Village",
+      "era": "both",
+      "needs": "Song of Storms",
+      "hint": "As an adult, learn the Song of Storms from the man in the windmill. Play it there as a child to drain the well, then clear the Bottom of the Well. Needed anyway to cross the desert.",
+      "remakeNote": "New to the remake: one of the 7 side quests in the Threads of Time quest log, per early guides (Game8, Zelda Wiki)."
+    }
+  ]
+}

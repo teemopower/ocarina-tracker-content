@@ -20,7 +20,7 @@
 </p>
 
 - Gold Skulltulas, each with a hint and what you need to reach it
-- Heart Pieces, Bottles, Masks, the Trading Quest, Fairy Thoughts and Great Fairy Fountains
+- Heart Pieces, Bottles, Masks, the Trading Quest, Fairy Thoughts, Great Fairy Fountains and Side Quests
 - An Areas tab that shows everything left in each place, and Young/Adult switching to see what you can grab right now
 - Search across every list, and checklists that update on their own when the remake is patched
 - No account or sign-in; your progress stays on your device and works offline
@@ -62,6 +62,7 @@ content/
   trading-quest.json       — Trading Quest (11)
   fairy-thoughts.json      — Fairy Thoughts (24)
   fountains.json           — Great Fairy Fountains (6)
+  side-quests.json         — Side Quests from the Threads of Time log (7)
   hall-of-fallen-foes.json — Hall of Fallen Foes (10 bosses, 75 enemies, 3 trials)
   watchouts.json           — notes on the Watch-outs screen (app 1.2+)
 ```

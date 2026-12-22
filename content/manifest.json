@@ -1,7 +1,7 @@
 {
-  "version": 14,
-  "updatedAt": "2026-12-20",
-  "totalItems": 278,
+  "version": 15,
+  "updatedAt": "2026-12-21",
+  "totalItems": 285,
   "lists": [
     {
       "id": "skulltulas",
@@ -44,6 +44,12 @@
       "title": "Great Fairy Fountains",
       "file": "content/fountains.json",
       "count": 6
+    },
+    {
+      "id": "sidequests",
+      "title": "Side Quests",
+      "file": "content/side-quests.json",
+      "count": 7
     }
   ],
   "hall": {
