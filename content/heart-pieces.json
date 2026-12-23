@@ -31,8 +31,9 @@
       "id": "heart-04",
       "title": "Rooftop by the owl drop",
       "region": "Kakariko Village",
-      "era": "adult",
-      "hint": "Accept the owl's ride down from the top of Death Mountain. He drops you on a village roof — hop to the red roof next to it for the piece."
+      "era": "both",
+      "hint": "As a child, accept the owl's ride down from the top of Death Mountain; he drops you on a village roof, so hop to the red roof next to it. As an adult you can reach the same roof with the Hookshot instead.",
+      "remakeNote": "Per early guides, either age can get this one: the owl ride as a child, the Hookshot as an adult."
     },
     {
       "id": "heart-05",
@@ -46,9 +47,10 @@
       "id": "heart-06",
       "title": "Man on the Potion Shop roof",
       "region": "Kakariko Village",
-      "era": "adult",
-      "needs": "Hookshot",
-      "hint": "Leave through the Potion Shop's back door, hookshot onto the neighbouring roof, and talk to the man sitting up there."
+      "era": "both",
+      "needs": "Hookshot (adult) or a Cucco (child)",
+      "hint": "Talk to the man sitting on the roof next to the Potion Shop. As an adult, leave through the shop's back door and hookshot up. As a child, carry a cucco to a high spot nearby and glide over.",
+      "remakeNote": "Per early guides, a child can reach him with a cucco glide too."
     },
     {
       "id": "heart-07",
@@ -72,7 +74,8 @@
       "region": "Kakariko Graveyard",
       "era": "child",
       "needs": "10 Rupees per dig",
-      "hint": "At night, pay Dampé 10 rupees a dig and let him dig where you point. The prize spot is random, so save first and reload if the dig comes up empty."
+      "hint": "At night, pay Dampé 10 rupees a dig and let him dig where you point. The prize spot is random, so save first and reload if the dig comes up empty.",
+      "remakeNote": "Per early guides, some hard-ground dig spots cost a few extra Rupees (guides say 5 or 10)."
     },
     {
       "id": "heart-10",
