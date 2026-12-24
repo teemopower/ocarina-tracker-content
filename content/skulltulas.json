@@ -455,28 +455,29 @@
       "title": "On the rock arch",
       "region": "Gerudo Valley",
       "era": "adult",
-      "needs": "Longshot",
+      "needs": "Hookshot or Longshot",
       "nightOnly": true,
-      "hint": "The spider sits on the big rock arch near the carpenters' tent. Pull it down with the longshot after dark."
+      "hint": "The spider sits on the big rock arch near the carpenters' tent. Pull it down after dark; the Longshot is the sure reach.",
+      "remakeNote": "Early guides differ: some say the Hookshot reaches it, others list the Longshot."
     },
     {
       "id": "skulltula-55",
       "title": "Rock wall above the fortress",
       "region": "Gerudo Fortress",
       "era": "adult",
-      "needs": "Hookshot or Longshot",
+      "needs": "Longshot",
       "nightOnly": true,
-      "hint": "High on the rock wall above the top of the fortress, a spider waits at night. Pull it down from the roof; the Longshot gives you the safest reach.",
-      "remakeNote": "Early guides disagree on whether the Hookshot reaches or you need the Longshot."
+      "hint": "High on the rock wall above the top of the fortress, a spider waits at night. Pull it down from the roof with the Longshot.",
+      "remakeNote": "Most early guides say the Longshot; one says the Hookshot is enough."
     },
     {
       "id": "skulltula-56",
       "title": "Far target in the archery range",
       "region": "Gerudo Fortress",
       "era": "adult",
-      "needs": "Hookshot or Longshot",
+      "needs": "Gerudo Membership Card, Hookshot or Longshot",
       "nightOnly": true,
-      "hint": "In the horseback archery range, go on foot at night and check behind the farthest target. Use the hookshot or longshot to reach it."
+      "hint": "Free all four carpenters first so the guards let you into the horseback archery range. Then go on foot at night and check behind the farthest target, and pull it down with the Hookshot or Longshot."
     },
     {
       "id": "skulltula-57",

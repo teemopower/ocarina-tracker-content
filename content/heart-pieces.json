@@ -268,8 +268,8 @@
       "title": "Horseback archery",
       "region": "Gerudo Fortress",
       "era": "adult",
-      "needs": "Epona, Fairy Bow",
-      "hint": "Ride Epona on the archery course and score at least 1,000 points. Ten bullseyes at 100 points each gets you there."
+      "needs": "Epona, Fairy Bow, Gerudo Membership Card",
+      "hint": "Free all four carpenters to get the membership card, then ride Epona on the archery course and score at least 1,000 points. Ten bullseyes at 100 points each gets you there."
     },
     {
       "id": "heart-34",
