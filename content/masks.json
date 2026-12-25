@@ -33,8 +33,8 @@
       "title": "Bunny Hood → Running Man",
       "region": "Hyrule Field",
       "era": "child",
-      "needs": "50 Rupees to borrow",
-      "hint": "Borrow the bunny hood and catch the Running Man on his laps around Hyrule Field. He pays as much as your wallet can hold — the payout that funds the rest of the game."
+      "needs": "50 Rupees to borrow; Jabu-Jabu's Belly cleared",
+      "hint": "Borrow the bunny hood and catch the Running Man on his laps around Hyrule Field. He only shows up after Jabu-Jabu's Belly, so try on the way back from Zora's Domain. He pays as much as your wallet can hold."
     },
     {
       "id": "mask-05",

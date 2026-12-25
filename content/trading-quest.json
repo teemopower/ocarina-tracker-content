@@ -30,7 +30,8 @@
       "title": "Odd Mushroom → Granny (TIMED)",
       "region": "Kakariko Village",
       "era": "adult",
-      "hint": "Take the mushroom to Granny in the Kakariko Potion Shop. Hurry — it spoils fast, so go straight there. She brews it into a potion."
+      "hint": "Take the mushroom to Granny in the Kakariko Potion Shop before it spoils. Warp songs won't work while it's spoiling, but Epona can carry you across Hyrule Field. She brews it into a potion.",
+      "remakeNote": "Per early guides the remake gives you 4 minutes (the original gave 3)."
     },
     {
       "id": "trade-05",
